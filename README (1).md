@@ -43,7 +43,8 @@ Operadores logicos: `and`, `or`, `not`
 
 Comprobar pertenencia: `in`, `not in`
 
-## Repetitivas
+## RepetitivasP
+
 
 ## Funciones
 
@@ -51,3 +52,24 @@ Comprobar pertenencia: `in`, `not in`
 
 ## Clases y objetos
 # python_intermedio
+
+## las funciones anonimas  en python son llamadas .lamda. ,estas funciones tiene las siguientes propiedades
+1. se escribe en una unica sentecia 
+2. no tienne nombre (anonima)
+3. su cuerpo conlleba un (return): implicito
+4.puede recibir cualquier numero de parametro
+
+la estructura para definir una funcion lambda ,es la siguiente:
+
+1 escribir la paslabra reserbada lambda 
+2 especificar la cantidad de parametros 
+3 luego indicar los datos de retorno
+
+{TIP} puesto que esta funcion es anonima para ejecutarla debemos  almacenar la funcion en una variable.
+
+
+---python ---
+
+ lambda a,b: a+b
+ suma=lambda a,b: a+b
+ suma(3,6)
