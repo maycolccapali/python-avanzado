@@ -62,4 +62,8 @@ existen casos domnxde necesitamos mas expresividad en la anotacion de tipos
 list{str} listas de cadenas de texto
 lista{int} lista de numeros enteros
 dict{str,float} diccionario donde las claves son cadenas de texto y los valores flotantes/decimales.
-## **multiples** 
+## **multiples**
+
+en este caso vamos a indicar q un detwerminado parametro puede ser de un tipo de otro tenemos que especificarlo usando el operador "/"
+tuplie/dict - puede ser dato de tipo tupla o diccionario
+list[str/int;float int]
