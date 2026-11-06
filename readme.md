@@ -34,3 +34,32 @@ def sumar (a,b):
  print(sumar(78,56))
  print(sumar(45,5))    
  ```  
+
+ ## **simple**
+
+ nos permite indicar que tipos de datos resivira una variable,parametro
+ y el valor de retorno de una funcion
+ para utilizarlos debemos indicar el tipo de dato despues del separador
+ en el caso del valor de retorno usaremos     luego el tipo de dato  y finalmente el separador     
+ iondica el inicio del bloque de codigo de la funcion
+
+las ANOTACIONES DE TIPO son una herramienta que nos permiote
+complementar la documentacion de nuestro codigo
+**tenemos los siguientes**
+
+int-numeros enteros
+float- numero decimales
+bool-datos boleanos
+str-dato tipo texto
+list- listas
+tuple- tuplas
+dict-diccionarios
+
+## **compuestos**
+existen casos domnxde necesitamos mas expresividad en la anotacion de tipos
+¿que ocurre si queremos indicar una lista de cadenas o un conjunto de enteros?
+
+list{str} listas de cadenas de texto
+lista{int} lista de numeros enteros
+dict{str,float} diccionario donde las claves son cadenas de texto y los valores flotantes/decimales.
+## **multiples** 
