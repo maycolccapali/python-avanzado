@@ -1,0 +1,37 @@
+en la siguiente funcion deberan escribir la documentacion segun la convencion para el docstring de funciones:
+
+def area rectangulo (a,b):
+return b*h
+
+def area_rectangulo(b, h):
+     """
+       Calcula el área de un rectángulo.
+   
+       Parámetros:
+           b (float): Base del rectángulo.
+           h (float): Altura del rectángulo.
+   
+       Retorna:
+           float: El área del rectángulo.
+       """
+    return b * h
+
+## FUNCIONES PARA HALLAR LA POTENCIA DE UN NUMERO
+
+
+def potencia(n: int , p: int)-> int:
+    """_summary_
+
+    Args:
+        n (int): _numero base
+        p (int): _potencia
+
+    Returns:
+        int: _resultado que se dara en la operacion(n elevado a p😊)
+    """
+     resultado: int=1
+     for _ in range (p):
+          resultado *=
+          return resultado
+
+     

@@ -1,0 +1,18 @@
+def generar_perfil_usuario(**kwargs: str) -> str:
+    perfil: str = ""
+
+    for clave, valor in kwargs.items():
+        perfil += f"{clave.capitalize()}: {valor}\n"
+
+    return perfil
+
+
+# Prueba de la función
+resultado = generar_perfil_usuario(
+    nombre="Carlos",
+    edad="25",
+    pais="Perú",
+    profesion="Programador"
+)
+
+print(resultado)

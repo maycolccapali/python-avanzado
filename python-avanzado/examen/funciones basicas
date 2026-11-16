@@ -1,0 +1,11 @@
+def calcular_area_rectangulo(base, altura):
+    return base * altura
+
+
+
+resultado1 = calcular_area_rectangulo(5, 10)
+resultado2 = calcular_area_rectangulo(4.5, 3.2)
+
+
+print("Área del primer rectángulo:", resultado1)
+print("Área del segundo rectángulo:", resultado2)

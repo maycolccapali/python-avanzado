@@ -1,0 +1,25 @@
+def crear_validador_limite(limite_maximo: int):
+    """
+    Crea un validador que comprueba si un número no supera
+    el límite máximo establecido.
+
+    Args:
+        limite_maximo (int): Valor máximo permitido.
+
+    Returns:
+        function: Función que valida si un número está dentro del límite.
+    """
+
+    def validador(numero: int) -> bool:
+        return numero <= limite_maximo
+
+    return validador
+
+
+# Crear un validador con límite de 100
+validar = crear_validador_limite(100)
+
+# Pruebas del closure
+print(validar(80))
+print(validar(100))
+print(validar(150))

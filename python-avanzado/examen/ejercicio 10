@@ -1,0 +1,11 @@
+# Lista de palabras
+palabras: list[str] = ["sol", "computadora", "luz", "programacion", "ia", "python"]
+
+# Filtrar palabras con más de 4 caracteres
+palabras_filtradas: list[str] = list(
+    filter(lambda palabra: len(palabra) > 4, palabras)
+)
+
+# Mostrar el resultado
+print("Palabras originales:", palabras)
+print("Palabras filtradas:", palabras_filtradas)

@@ -1,0 +1,23 @@
+def calcular_potencia(base: float, exponente: float) -> float:
+    """
+    Calcula la potencia de un número elevado a un exponente.
+
+    Args:
+        base (float): Número que se desea elevar.
+        exponente (float): Potencia a la que se elevará la base.
+
+    Returns:
+        float: Resultado de elevar la base al exponente.
+
+    Examples:
+        >>> calcular_potencia(2.0, 3.0)
+        8.0
+        >>> calcular_potencia(5.0, 2.0)
+        25.0
+    """
+    return base ** exponente
+
+
+# Pruebas de la función
+print(calcular_potencia(2.0, 3.0))
+print(calcular_potencia(5.0, 2.0))

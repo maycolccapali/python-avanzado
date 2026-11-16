@@ -1,0 +1,9 @@
+def unir_frases(*args: str) -> str:
+    resultado: str = " ".join(args)
+    return resultado
+
+
+# Prueba de la función
+frase = unir_frases("Hola", "bienvenido", "al curso", "de Python")
+
+print(frase)

@@ -1,0 +1,7 @@
+# Crear la función lambda
+es_par = lambda numero: numero % 2 == 0
+
+
+# Pruebas de la función
+print(es_par(8))  # Número par
+print(es_par(7))  # Número impar

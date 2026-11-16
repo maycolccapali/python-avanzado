@@ -1,0 +1,11 @@
+# Lista de precios originales
+precios: list[float] = [10.5, 20.0, 50.0, 5.99]
+
+# Incrementar los precios en un 10% usando map() y lambda
+precios_actualizados: list[float] = list(
+    map(lambda precio: precio * 1.10, precios)
+)
+
+# Imprimir el resultado
+print("Precios originales:", precios)
+print("Precios con aumento del 10%:", precios_actualizados)

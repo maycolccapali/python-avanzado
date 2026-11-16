@@ -1,0 +1,11 @@
+def obtener_promedio(numeros: list[int]) -> float:
+    promedio: float = sum(numeros) / len(numeros)
+    return promedio
+
+
+# Prueba de la función
+valores: list[int] = [10, 15, 20, 25, 30]
+
+resultado: float = obtener_promedio(valores)
+
+print("El promedio es:", resultado)
