@@ -1,0 +1,16 @@
+#python utiliza para el nombrado de variable de convencion de tipo snake_case.
+#para la creacion de variables python nos permite: declar, inicializar o ambos a las vez 
+
+edad=20
+#las variablesa son mutables -> son mutablespor que pueden cambiar su valor 
+edad=30
+ejercicio:
+
+# constantes
+# no existe constante pero por convencion cuando se requiere declarar uns constante se pone el nombre en mayusculas 
+#una constante es un dato que nunca va cambiar 
+DNI=2344414
+PI=3.141516
+MACADRESSES="5H:56:F4:F5"
+DNI=60214640
+print(DNI)
